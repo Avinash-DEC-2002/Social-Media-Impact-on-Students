@@ -27,23 +27,17 @@ An interactive Power BI dashboard has been developed to explore student behavior
 
 ## 🖼️ Dashboard Preview
 
-### 1. Executive Overview
-![Executive Overview](Screenshots/Executive%20Overview.png)
+![Executive Overview](Executive%20Overview.png)
 
-### 2. Mental Health & Lifestyle
-![Mental Health & Lifestyle](Screenshots/Mental%20Health%20%26%20Lifestyle.png)
+![Mental Health & Lifestyle](Mental%20Health%20%26%20Lifestyle.png)
 
-### 3. Academic Impact
-![Academic Impact](Screenshots/Academic%20Impact.png)
+![Academic Impact](Academic%20Impact.png)
 
-### 4. Relationships & Conflicts
-![Relationships & Conflicts](Screenshots/Relationships%20and%20Conflicts.png)
+![Relationships & Conflicts](Relationships%20and%20Conflicts.png)
 
-### 5. Interactive Story View
-![Interactive Story View](Screenshots/Interactive%20Story%20View.png)
+![Interactive Story View](Interactive%20Story%20View.png)
 
-### 6. Student Profile
-![Student Profile](Screenshots/Student%20Profile.png)
+![Student Profile](Student%20Profile.png)
 
 The project consists of six interactive report pages:
 
