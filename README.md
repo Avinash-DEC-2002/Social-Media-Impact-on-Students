@@ -79,6 +79,19 @@ Social-Media-Impact-on-Students/
 │
 └── Screenshots/
 ```
+## 📂 Project Files
+
+| File Name | Description |
+|---|---|
+| [Power BI Dashboard (.pbix)](Power%20BI%20Project.pbix) | Download the complete interactive Power BI project |
+| [Executive Overview](Executive%20Overview.png) | Executive Dashboard |
+| [Mental Health & Lifestyle](Mental%20Health%20%26%20Lifestyle.png) | Mental Health Analysis |
+| [Academic Impact](Academic%20Impact.png) | Academic Performance Analysis |
+| [Relationships and Conflicts](Relationships%20and%20Conflicts.png) | Relationship & Conflict Analysis |
+| [Interactive Story View](Interactive%20Story%20View.png) | Interactive Bookmark Views |
+| [Student Profile](Student%20Profile.png) | Student-Level Drill-through Analysis |
+
+
 
 ## 💡 Project Outcome
 
