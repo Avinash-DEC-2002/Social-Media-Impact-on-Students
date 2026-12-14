@@ -75,9 +75,13 @@ The project consists of six interactive report pages:
 Social-Media-Impact-on-Students/
 │
 ├── README.md
-├── Power BI Project.pbix
-│
-└── Screenshots/
+├── Social Media Impact on Students – Power BI Dashboard.pbix
+├── Executive Overview.png
+├── Mental Health & Lifestyle.png
+├── Academic Impact.png
+├── Relationships and Conflicts.png
+├── Interactive Story View.png
+└── Student Profile.png
 ```
 ## 📂 Project Files
 
