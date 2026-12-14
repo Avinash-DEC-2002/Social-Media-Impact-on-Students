@@ -83,7 +83,7 @@ Social-Media-Impact-on-Students/
 
 | File Name | Description |
 |---|---|
-[📊 Download Power BI Dashboard](Social%20Media%20Impact%20on%20Students%20%E2%80%93%20Power%20BI%20Dashboard.pbix)
+| [📊 Power BI Dashboard](https://github.com/Avinash-DEC-2002/Social-Media-Impact-on-Students/blob/main/Social%20Media%20Impact%20on%20Students%20%E2%80%93%20Power%20BI%20Dashboard.pbix) | Complete Interactive Power BI Dashboard Project |
 | [Executive Overview](Executive%20Overview.png) | Executive Dashboard |
 | [Mental Health & Lifestyle](Mental%20Health%20%26%20Lifestyle.png) | Mental Health Analysis |
 | [Academic Impact](Academic%20Impact.png) | Academic Performance Analysis |
